@@ -1098,9 +1098,16 @@ ul {
     transition: var(--transition-fast);
 }
 
-.footer-links-group a:hover {
+.footer-links-group a:hover,
+.footer-team a:hover {
     color: var(--primary-light);
     transform: translateX(4px);
+}
+
+.footer-team a {
+    color: rgba(255, 255, 255, 0.5);
+    text-decoration: none;
+    transition: var(--transition-fast);
 }
 
 .footer-bottom {
